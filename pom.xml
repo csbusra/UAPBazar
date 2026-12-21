@@ -77,9 +77,9 @@
                 <configuration>
                     <source>17</source>
                     <doclint>none</doclint>
-                    <reportOutputDirectory>
-                        ${project.build.directory}/site/apidocs
-                    </reportOutputDirectory>
+                    <sourceFileIncludes>
+                        <sourceFileInclude>*.java</sourceFileInclude>
+                    </sourceFileIncludes>
                 </configuration>
             </plugin>
         </plugins>
