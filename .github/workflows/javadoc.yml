@@ -1,3 +1,4 @@
+
 name: Java Documentation
 
 on:
@@ -23,9 +24,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          cache: maven
 
       - name: Generate API documentation
-        run: |
-          mkdir -p target/site/apidocs
-          javadoc -d target/site/apidocs -sourcepath . \
-            -subpackages application
+        run: mvn -B javadoc:javadoc
